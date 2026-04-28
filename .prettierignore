@@ -1,0 +1,10 @@
+node_modules
+/coverage
+/docs
+env-variables.manifest.json
+package-lock.json
+*.md
+*.html
+*.yml
+/_helpers/meta-template/_package.json
+flex-dialpad-addon.private.js
